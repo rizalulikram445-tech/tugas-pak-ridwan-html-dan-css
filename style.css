@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap');
+
+/*=====RESET & GLOBAL=====*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(251, 248, 248);
+    color: black;
+}
+
+/*=====HEADER=====*/
+header {
+    background-color: #005f77;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/*=====NAVIGATION=====*/
+nav {
+    background-color: #00a2c6;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-radius: 8px;
+}
+
+nav ul {
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    list-style-type: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 150px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 7px;
+}
+
+/*=====CONTAINER=====*/
+.container {
+    max-width: 1200;
+    margin: 0 auto;
+    overflow: none;
+}
+
+main {
+    float: left;
+    width: 70%;
+    padding: 20px;
+    color: black;
+    text-align: left;
+}
+
+aside {
+    float: right;
+    width: 30%;
+    padding: 20px;
+    color: black;
+    text-align: left;
+}
+
+aside ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.card {
+    box-shadow: 0 4px 8px black;
+    border-radius: 8px;
+    background-color: white;
+    padding: 30px;
+    margin: 15px;
+}
+
+footer {
+    background-color: #005f77;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    clear: both;
+    font-weight: bold; 
+}
+
